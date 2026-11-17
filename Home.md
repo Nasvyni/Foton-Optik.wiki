@@ -1,0 +1,3 @@
+Welcome to the Foton-Optik wiki!
+...
+idk ill refine this later i did my first game jam solo so im tired rn tehee
